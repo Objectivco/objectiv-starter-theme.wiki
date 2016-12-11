@@ -2,7 +2,7 @@
 Below is a list of all functions that we have created to make it easier to develop with our starter theme.
 
 ## Function Categories
-1. [Attributes][#attributes]
+1. [Attributes](#Attributes)
 
 
 ## Attributes
