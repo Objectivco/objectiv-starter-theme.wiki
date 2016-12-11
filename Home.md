@@ -14,3 +14,6 @@ We use [Yarn](yarnpkg.com) as our package manager instead of NPM. It's a lot fas
 
 ## Gulp
 We handle all of our compiling and minifying with [Gulp](http://gulpjs.com). Gulp will automatically watch and compile the Sass and JS files in the `assets` directory. [Bitters](http://bitters.bourbon.io/), [Bourbon](http://bourbon.io), & [Neat](http://neat.bourbon.io/) all come bundled with the theme.
+
+## Theme Hook Alliance
+We use the [Theme Hook Alliance](https://github.com/zamoose/themehookalliance) to provide hooks for theme and plugins developers to more easily extend the theme.
