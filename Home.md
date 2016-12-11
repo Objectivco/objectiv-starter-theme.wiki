@@ -2,7 +2,7 @@
 This is a solid starter theme for building WordPress themes on top of the [Timber Framework](http://upstatement.com/timber/). You can build your own parent theme on top of this starter or create a [child theme](https://codex.wordpress.org/Child_Themes).
 
 ## Timber Framework
-If you are not familiar with the Timber framework, this starter theme will look very different from other WordPress themes. The main difference is that Timber separates the logic of your code from the HTML templates. [Twig](http://twig.sensiolabs.org/) is used for the templating language to access the logic in the separate PHP files.
+If you are not familiar with the [Timber framework](http://upstatement.com/timber/), this starter theme will look very different from other WordPress themes. The main difference is that Timber separates the logic of your code from the HTML templates. [Twig](http://twig.sensiolabs.org/) is used for the templating language to access the logic in the separate PHP files.
 
 Before developing with our starter theme, we highly recommend that you read both the Timber and Twig documentation  to get a grasp of how things work in this starter theme.
 
