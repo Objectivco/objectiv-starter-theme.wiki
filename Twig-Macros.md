@@ -1,5 +1,23 @@
 We have some custom macros for working with common elements in the theme.
+## Class Attr
+```twig
+{% import '_macros/_classAttr.twig' as m_classAttr %}
+{{m_classAttr.classAttr('className')}}
+```
+
 ## Responsive Images
+**Fixed Width**
+```twig
+{% import '_macros/_img.twig' as m_img %}
+{{m_img.fixed(imageId, {alt: 'post thumbnail', class: 'fixed'})}}
+```
+
+**Responsive Width**
+```twig
+{% import '_macros/_img.twig' as m_img %}
+{{m_img.responsive(imageId, {alt: 'post thumbnail', class: 'responsive'})}}
+```
+
 ## SVG Icons
 ```twig
 {% import '_macros/_svg.twig' as m_svg %}
